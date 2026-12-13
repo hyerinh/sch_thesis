@@ -1,0 +1,27 @@
+{
+  "name": "pilot_hotpotqa",
+  "dataset": "hotpotqa",
+  "n_questions": 100,
+  "seed": 0,
+  "retrieval_device": "cpu",
+  "design": {
+    "kind": "factorial",
+    "anchor": {"context_budget": 2000, "context_order": "desc", "max_steps": 2},
+    "space": {
+      "retriever": ["bm25", "dense"],
+      "chunk_size": [32, 128],
+      "top_k": [3, 10],
+      "reranker": ["none", "cross-encoder"],
+      "prompt": ["minimal", "reasoning"],
+      "loop": ["single", "decompose"]
+    }
+  },
+  "models": [
+    {"backend": "llamacpp", "gguf": "models/qwen2.5-1.5b-instruct-q8_0.gguf", "name": "Qwen2.5-1.5B", "parallel": 16},
+    {"backend": "llamacpp", "gguf": "models/gemma-2-2b-it-Q8_0.gguf", "name": "Gemma-2-2B", "parallel": 16},
+    {"backend": "llamacpp", "gguf": "models/granite-3.3-2b-instruct-Q8_0.gguf", "name": "Granite-3.3-2B", "parallel": 16},
+    {"backend": "llamacpp", "gguf": "models/qwen2.5-3b-instruct-q8_0.gguf", "name": "Qwen2.5-3B", "parallel": 16},
+    {"backend": "llamacpp", "gguf": "models/Llama-3.2-3B-Instruct-Q8_0.gguf", "name": "Llama-3.2-3B", "parallel": 8},
+    {"backend": "llamacpp", "gguf": "models/microsoft_Phi-4-mini-instruct-Q8_0.gguf", "name": "Phi-4-mini", "parallel": 8}
+  ]
+}

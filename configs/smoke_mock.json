@@ -1,0 +1,21 @@
+{
+  "name": "smoke_mock",
+  "dataset": "hotpotqa",
+  "n_questions": 20,
+  "seed": 0,
+  "design": {
+    "kind": "factorial",
+    "space": {
+      "retriever": ["bm25", "dense"],
+      "chunk_size": [32, 128],
+      "top_k": [3, 10],
+      "prompt": ["minimal", "reasoning"],
+      "loop": ["single", "iterative"]
+    }
+  },
+  "models": [
+    {"backend": "mock", "name": "mock-a", "skill": 0},
+    {"backend": "mock", "name": "mock-b", "skill": 1},
+    {"backend": "mock", "name": "mock-c", "skill": 2}
+  ]
+}

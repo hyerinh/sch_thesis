@@ -1,0 +1,7 @@
+model_a,model_b,mean_diff,min_diff,max_diff,a_wins,b_wins,ties,sig_a_wins,sig_b_wins,flip_rate,sig_reversal
+Gemma-2-9B,Granite-3.3-8B,0.04484375,-0.145,0.225,34,30,0,29,16,0.5059523809523809,True
+Gemma-2-9B,Llama-3.1-8B,0.12406249999999999,-0.005,0.34,63,1,0,35,0,0.03125,False
+Gemma-2-9B,Qwen2.5-7B,-0.06625,-0.21,0.07,25,37,2,0,32,0.45882936507936506,False
+Granite-3.3-8B,Llama-3.1-8B,0.07921875,-0.185,0.33,35,29,0,31,19,0.5034722222222222,True
+Granite-3.3-8B,Qwen2.5-7B,-0.11109374999999999,-0.215,-0.025,0,64,0,0,53,0.0,False
+Llama-3.1-8B,Qwen2.5-7B,-0.1903125,-0.44,0.0,0,62,2,0,41,0.0,False

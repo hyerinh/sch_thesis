@@ -1,0 +1,25 @@
+{
+ "n_models":6,
+ "n_harness":8,
+ "n_q":200,
+ "same_output":{
+  "minimal":0.9977,
+  "reasoning":0.7029
+ },
+ "same_decision":{
+  "minimal":1.0,
+  "reasoning":0.9725
+ },
+ "mean_abs_cell_change":0.0025,
+ "max_abs_cell_change":0.015,
+ "pair_flip_rate":0.0083333333,
+ "overall_order_flips":0,
+ "share_MV":0.5361738816,
+ "share_HV":0.2475708485,
+ "share_MxH":0.21625527,
+ "HV_MV":0.616438262,
+ "sig_rev":0,
+ "margin":0.060125,
+ "shapley_engine":0.0008777943,
+ "shapley_m_engine":0.0005769078
+}

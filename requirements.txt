@@ -1,0 +1,13 @@
+# GPU experiments: pip install vllm==0.35.0 (installs a matching CUDA torch)
+# laptop pilot: install a CUDA build of torch first
+transformers>=4.46
+sentence-transformers>=3.0
+datasets>=3.0
+numpy
+pandas
+scipy
+statsmodels
+matplotlib
+requests
+tabulate
+pytest

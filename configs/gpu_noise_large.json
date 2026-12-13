@@ -1,0 +1,55 @@
+{
+  "seed": 0,
+  "retrieval_device": "cuda",
+  "pause_on_battery": false,
+  "n_questions": 200,
+  "name": "gpu_noise_large",
+  "dataset": "hotpotqa",
+  "cache_namespace": "noise_rerun",
+  "design": {
+    "kind": "factorial",
+    "anchor": {
+      "context_budget": 2000,
+      "context_order": "desc",
+      "max_steps": 2,
+      "retriever": "dense",
+      "reranker": "none"
+    },
+    "space": {
+      "chunk_size": [
+        32,
+        128
+      ],
+      "top_k": [
+        3,
+        10
+      ],
+      "prompt": [
+        "minimal",
+        "reasoning"
+      ]
+    }
+  },
+  "models": [
+    {
+      "backend": "vllm",
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "name": "Qwen2.5-7B"
+    },
+    {
+      "backend": "vllm",
+      "model_id": "unsloth/Meta-Llama-3.1-8B-Instruct",
+      "name": "Llama-3.1-8B"
+    },
+    {
+      "backend": "vllm",
+      "model_id": "ibm-granite/granite-3.3-8b-instruct",
+      "name": "Granite-3.3-8B"
+    },
+    {
+      "backend": "vllm",
+      "model_id": "unsloth/gemma-2-9b-it",
+      "name": "Gemma-2-9B"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+ "sets": {
+  "small": [
+   "Gemma-2-2B",
+   "Granite-3.3-2B",
+   "Llama-3.2-3B",
+   "Phi-4-mini"
+  ],
+  "large": [
+   "Qwen2.5-7B",
+   "Llama-3.1-8B",
+   "Granite-3.3-8B",
+   "Gemma-2-9B"
+  ],
+  "all": [
+   "Gemma-2-2B",
+   "Granite-3.3-2B",
+   "Llama-3.2-3B",
+   "Phi-4-mini",
+   "Qwen2.5-7B",
+   "Llama-3.1-8B",
+   "Granite-3.3-8B",
+   "Gemma-2-9B"
+  ]
+ },
+ "summary": {
+  "small": {
+   "models": [
+    "Gemma-2-2B",
+    "Granite-3.3-2B",
+    "Llama-3.2-3B",
+    "Phi-4-mini"
+   ],
+   "range_mean": 0.23375,
+   "share_MV": 0.307995757338731,
+   "share_HV": 0.5454884052443847,
+   "share_MxH": 0.14651583741688393,
+   "HV_MV": 1.5225227489154587,
+   "eta2": 0.015192538446914011,
+   "sig_rev": 2,
+   "pairs": 6,
+   "margin": 0.07131249999999995,
+   "VDRm": {
+    "L0": 0.0898,
+    "L1": 0.0878,
+    "L2": 0.0886,
+    "L3": 0.0
+   },
+   "GAP": {
+    "L0": 0.4675,
+    "L1": 0.4012,
+    "L2": 0.2669,
+    "L3": 0.0
+   },
+   "shapley_m_retrieval": 0.05503712092168162,
+   "shapley_m_prompt": 0.9449628790783182,
+   "ext_HV_MV": 4.405713221041313,
+   "ext_sig_rev": 5,
+   "ext_shapley_m_iface": 0.9886855521798011
+  },
+  "large": {
+   "models": [
+    "Gemma-2-9B",
+    "Granite-3.3-8B",
+    "Llama-3.1-8B",
+    "Qwen2.5-7B"
+   ],
+   "range_mean": 0.25875,
+   "share_MV": 0.3945430764599074,
+   "share_HV": 0.1826765209991182,
+   "share_MxH": 0.4227804025409747,
+   "HV_MV": 0.7407800449831929,
+   "eta2": 0.06720233777910985,
+   "sig_rev": 2,
+   "pairs": 6,
+   "margin": 0.07,
+   "VDRm": {
+    "L0": 0.0848,
+    "L1": 0.0807,
+    "L2": 0.0736,
+    "L3": 0.0
+   },
+   "GAP": {
+    "L0": 0.5175,
+    "L1": 0.4325,
+    "L2": 0.2944,
+    "L3": 0.0
+   },
+   "shapley_m_retrieval": 0.07879847618779717,
+   "shapley_m_prompt": 0.9212015238122027,
+   "ext_HV_MV": 2.7494064282312127,
+   "ext_sig_rev": 4,
+   "ext_shapley_m_iface": 0.978551322472484
+  },
+  "all": {
+   "models": [
+    "Gemma-2-2B",
+    "Gemma-2-9B",
+    "Granite-3.3-2B",
+    "Granite-3.3-8B",
+    "Llama-3.1-8B",
+    "Llama-3.2-3B",
+    "Phi-4-mini",
+    "Qwen2.5-7B"
+   ],
+   "range_mean": 0.24625000000000002,
+   "share_MV": 0.36694279747939124,
+   "share_HV": 0.30495752027353085,
+   "share_MxH": 0.328099682247078,
+   "HV_MV": 0.9108180017568793,
+   "eta2": 0.03762642556240653,
+   "sig_rev": 10,
+   "pairs": 28,
+   "margin": 0.07,
+   "VDRm": {
+    "L0": 0.0942,
+    "L1": 0.091,
+    "L2": 0.0824,
+    "L3": 0.0
+   },
+   "GAP": {
+    "L0": 0.4925,
+    "L1": 0.4169,
+    "L2": 0.2806,
+    "L3": 0.0
+   },
+   "shapley_m_retrieval": 0.10122170896804829,
+   "shapley_m_prompt": 0.8987782910319515,
+   "ext_HV_MV": 3.069571722999782,
+   "ext_sig_rev": 20,
+   "ext_shapley_m_iface": 0.9726420811406233
+  }
+ }
+}

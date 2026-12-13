@@ -1,0 +1,216 @@
+{
+  "score": "tagged:acc",
+  "variance": {
+    "n_models": 8,
+    "n_harnesses": 64,
+    "n_questions": 200,
+    "total_var": 0.009966712856292723,
+    "MV": 0.003657213497161866,
+    "HV": 0.0030394240379333485,
+    "MxH": 0.0032700753211975095,
+    "share_MV": 0.36694279747939124,
+    "share_HV": 0.30495752027353085,
+    "share_MxH": 0.328099682247078,
+    "HVbar": 0.006309499359130859,
+    "MVbar": 0.006927288818359374,
+    "HVbar_over_MVbar": 0.9108180017568793,
+    "partial_eta2_MxH": 0.03762642556240653,
+    "F_MxH": 7.780407614885573,
+    "p_MxH": 0.0
+  },
+  "ranking": {
+    "kendall_tau_mean": 0.46622148158026244,
+    "kendall_tau_min": -0.1887128390240993,
+    "share_pairs_tau_below_0.5": 0.533234126984127,
+    "winner_share": [
+      0.046875,
+      0.3125,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.140625,
+      0.5
+    ],
+    "n_distinct_winners": 4
+  },
+  "sig_reversal_pairs": 9,
+  "n_pairs": 28,
+  "disclosure": [
+    {
+      "level": "L0 model only",
+      "disclosed": "-",
+      "VDR": 0.33784659845488413,
+      "MCR_cond": 0.25860595703125,
+      "MCR": 0.25860595703125,
+      "GAP": 0.4925,
+      "VDR_bc": 0.32929407128265914,
+      "MCR_bc": 0.24856724330357138,
+      "VDR_boot_mean": 0.3463991256271091,
+      "MCR_boot_mean": 0.2686446707589286
+    },
+    {
+      "level": "L1 +retriever,top_k",
+      "disclosed": "retriever,top_k",
+      "VDR": 0.3296405247279576,
+      "MCR_cond": 0.25540597098214285,
+      "MCR": 0.2547084263392857,
+      "GAP": 0.41687499999999994,
+      "VDR_bc": 0.3220075334821427,
+      "MCR_bc": 0.2443749999999999,
+      "VDR_boot_mean": 0.3372735159737724,
+      "MCR_boot_mean": 0.2650418526785715
+    },
+    {
+      "level": "L2 +chunking,rerank,context",
+      "disclosed": "retriever,top_k,chunk_size,reranker",
+      "VDR": 0.3054896763392857,
+      "MCR_cond": 0.24525669642857142,
+      "MCR": 0.25069754464285715,
+      "GAP": 0.28062500000000007,
+      "VDR_bc": 0.30478131975446426,
+      "MCR_bc": 0.24210100446428579,
+      "VDR_boot_mean": 0.30619803292410713,
+      "MCR_boot_mean": 0.2592940848214285
+    },
+    {
+      "level": "L3 +prompt,loop (full)",
+      "disclosed": "retriever,top_k,chunk_size,reranker,prompt,loop",
+      "VDR": 0.0,
+      "MCR_cond": 0.0,
+      "MCR": 0.20479910714285715,
+      "GAP": 0.0,
+      "VDR_bc": 0.0,
+      "MCR_bc": 0.19411830357142856,
+      "VDR_boot_mean": 0.0,
+      "MCR_boot_mean": 0.21547991071428574
+    }
+  ],
+  "shapley": [
+    {
+      "factor": "prompt",
+      "shapley_reduction": 0.21897135447888144,
+      "alone_reduction": 0.17744549257414682,
+      "share_of_total": 0.6481384021041809
+    },
+    {
+      "factor": "chunk_size",
+      "shapley_reduction": 0.0358451206059683,
+      "alone_reduction": 0.006099815879549331,
+      "share_of_total": 0.10609880570028897
+    },
+    {
+      "factor": "retriever",
+      "shapley_reduction": 0.025800141692161563,
+      "alone_reduction": 0.004365150417600383,
+      "share_of_total": 0.07636643911809846
+    },
+    {
+      "factor": "top_k",
+      "shapley_reduction": 0.021361707363809858,
+      "alone_reduction": 0.0034762237753186986,
+      "share_of_total": 0.06322901417834606
+    },
+    {
+      "factor": "reranker",
+      "shapley_reduction": 0.020767018766630264,
+      "alone_reduction": 0.002886103732245293,
+      "share_of_total": 0.06146878157603674
+    },
+    {
+      "factor": "loop",
+      "shapley_reduction": 0.015101255547432675,
+      "alone_reduction": 0.0023066444056374924,
+      "share_of_total": 0.04469855732304876
+    }
+  ],
+  "noise_margin": 0.07,
+  "disclosure_margin": [
+    {
+      "level": "L0 model only",
+      "disclosed": "-",
+      "VDR": 0.09424479518617902,
+      "MCR_cond": 0.1114501953125,
+      "MCR": 0.1114501953125,
+      "GAP": 0.4925,
+      "VDR_bc": 0.08751457835946763,
+      "MCR_bc": 0.10401942661830357,
+      "VDR_boot_mean": 0.10097501201289041,
+      "MCR_boot_mean": 0.11888096400669643
+    },
+    {
+      "level": "L1 +retriever,top_k",
+      "disclosed": "retriever,top_k",
+      "VDR": 0.09096908569335938,
+      "MCR_cond": 0.10853794642857142,
+      "MCR": 0.10934012276785714,
+      "GAP": 0.41687499999999994,
+      "VDR_bc": 0.0855805097307478,
+      "MCR_bc": 0.10304408482142853,
+      "VDR_boot_mean": 0.09635766165597096,
+      "MCR_boot_mean": 0.11563616071428574
+    },
+    {
+      "level": "L2 +chunking,rerank,context",
+      "disclosed": "retriever,top_k,chunk_size,reranker",
+      "VDR": 0.08236258370535714,
+      "MCR_cond": 0.09654017857142858,
+      "MCR": 0.10267857142857142,
+      "GAP": 0.28062500000000007,
+      "VDR_bc": 0.07986746651785712,
+      "MCR_bc": 0.09769810267857144,
+      "VDR_boot_mean": 0.08485770089285716,
+      "MCR_boot_mean": 0.1076590401785714
+    },
+    {
+      "level": "L3 +prompt,loop (full)",
+      "disclosed": "retriever,top_k,chunk_size,reranker,prompt,loop",
+      "VDR": 0.0,
+      "MCR_cond": 0.0,
+      "MCR": 0.056919642857142856,
+      "GAP": 0.0,
+      "VDR_bc": 0.0,
+      "MCR_bc": 0.04889508928571429,
+      "VDR_boot_mean": 0.0,
+      "MCR_boot_mean": 0.06494419642857142
+    }
+  ],
+  "shapley_margin": [
+    {
+      "factor": "prompt",
+      "shapley_reduction": 0.08470517595609027,
+      "alone_reduction": 0.08797390971864973,
+      "share_of_total": 0.8987782910319515
+    },
+    {
+      "factor": "chunk_size",
+      "shapley_reduction": 0.003156133208956037,
+      "alone_reduction": 0.002850813525063653,
+      "share_of_total": 0.03348867385961366
+    },
+    {
+      "factor": "retriever",
+      "shapley_reduction": 0.0019650757312774645,
+      "alone_reduction": 0.0020243866103036023,
+      "share_of_total": 0.020850761332713283
+    },
+    {
+      "factor": "top_k",
+      "shapley_reduction": 0.0016518186955224914,
+      "alone_reduction": 0.0016146131924220514,
+      "share_of_total": 0.01752689570028086
+    },
+    {
+      "factor": "loop",
+      "shapley_reduction": 0.0015690715540023084,
+      "alone_reduction": 0.0018910425049918078,
+      "share_of_total": 0.016648893457751526
+    },
+    {
+      "factor": "reranker",
+      "shapley_reduction": 0.0011975200403304305,
+      "alone_reduction": 0.000792750290461941,
+      "share_of_total": 0.012706484617688961
+    }
+  ]
+}

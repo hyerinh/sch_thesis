@@ -1,0 +1,35 @@
+{
+  "variance": {
+    "n_models": 4,
+    "n_harnesses": 384,
+    "n_questions": 200,
+    "total_var": 0.06376188280328642,
+    "MV": 0.010739237914512359,
+    "HV": 0.04447675844177638,
+    "MxH": 0.008545886446997676,
+    "share_MV": 0.1684272396353835,
+    "share_HV": 0.6975446220588072,
+    "share_MxH": 0.1340281383058093,
+    "HVbar": 0.05302264488877405,
+    "MVbar": 0.019285124361510034,
+    "HVbar_over_MVbar": 2.7494064282312127,
+    "partial_eta2_MxH": 0.12146263236629555,
+    "F_MxH": 27.51284661459118,
+    "p_MxH": 0.0
+  },
+  "ranking": {
+    "kendall_tau_mean": 0.48629810995563155,
+    "kendall_tau_min": -0.7071067811865477,
+    "share_pairs_tau_below_0.5": 0.4686004134029591,
+    "winner_share": [
+      0.53125,
+      0.015625,
+      0.0,
+      0.453125
+    ],
+    "n_distinct_winners": 3
+  },
+  "sig_reversal_pairs": 4,
+  "n_pairs": 6,
+  "noise_margin": 0.0675
+}

@@ -1,0 +1,90 @@
+{
+  "14d38d825f": {
+    "retriever": "dense",
+    "chunk_size": 32,
+    "top_k": 10,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "reasoning",
+    "loop": "single",
+    "max_steps": 3
+  },
+  "7f43400a03": {
+    "retriever": "dense",
+    "chunk_size": 32,
+    "top_k": 10,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "minimal",
+    "loop": "single",
+    "max_steps": 3
+  },
+  "a4ea4c4d96": {
+    "retriever": "dense",
+    "chunk_size": 32,
+    "top_k": 3,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "minimal",
+    "loop": "single",
+    "max_steps": 3
+  },
+  "ba505934d9": {
+    "retriever": "dense",
+    "chunk_size": 32,
+    "top_k": 3,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "reasoning",
+    "loop": "single",
+    "max_steps": 3
+  },
+  "128965a515": {
+    "retriever": "dense",
+    "chunk_size": 128,
+    "top_k": 3,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "minimal",
+    "loop": "single",
+    "max_steps": 3
+  },
+  "5e1bc3082d": {
+    "retriever": "dense",
+    "chunk_size": 128,
+    "top_k": 3,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "reasoning",
+    "loop": "single",
+    "max_steps": 3
+  },
+  "f972669935": {
+    "retriever": "dense",
+    "chunk_size": 128,
+    "top_k": 10,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "minimal",
+    "loop": "single",
+    "max_steps": 3
+  },
+  "fa4e118448": {
+    "retriever": "dense",
+    "chunk_size": 128,
+    "top_k": 10,
+    "reranker": "none",
+    "context_order": "desc",
+    "context_budget": 2000,
+    "prompt": "reasoning",
+    "loop": "single",
+    "max_steps": 3
+  }
+}
